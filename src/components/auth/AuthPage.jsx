@@ -93,9 +93,11 @@ export default function AuthPage() {
         {/* Left Hero */}
         <div className="lg:col-span-6 space-y-5 text-center lg:text-left">
           <div className="inline-flex items-center gap-3">
-            <div className="h-12 w-12 rounded-2xl bg-[#1877F2] text-white flex items-center justify-center shadow-lg shadow-blue-500/25">
-              <GraduationCap className="h-7 w-7" />
-            </div>
+            <img
+              src={`${import.meta.env.BASE_URL}icons/icon-192.png`}
+              alt="AlumniHub Logo"
+              className="h-12 w-12 rounded-2xl object-cover shadow-lg shadow-blue-500/25"
+            />
             <div>
               <h1 className="text-3xl font-extrabold tracking-tight text-[#1877F2]">
                 AlumniHub

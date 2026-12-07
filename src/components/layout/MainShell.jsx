@@ -89,9 +89,11 @@ export default function MainShell() {
               onClick={() => setActiveTab('feed')}
               className="flex items-center gap-2 shrink-0"
             >
-              <div className="h-9 w-9 rounded-xl bg-[#1877F2] text-white flex items-center justify-center shadow-sm">
-                <GraduationCap className="h-5 w-5" />
-              </div>
+              <img
+                src={`${import.meta.env.BASE_URL}icons/icon-192.png`}
+                alt="AlumniHub Logo"
+                className="h-9 w-9 rounded-xl object-cover shadow-sm"
+              />
               <span className="text-lg font-extrabold tracking-tight text-[#1877F2] hidden sm:inline">
                 AlumniHub
               </span>

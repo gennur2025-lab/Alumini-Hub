@@ -1,4 +1,4 @@
-const CACHE_NAME = 'alumnihub-pwa-v2';
+const CACHE_NAME = 'alumnihub-pwa-v3';
 const BASE_PATH = '/Alumini-Hub';
 const APP_SHELL = [
   `${BASE_PATH}/`,
